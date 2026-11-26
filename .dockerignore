@@ -1,0 +1,8 @@
+# Giảm build context: không gửi output build, IDE và dữ liệu chạy vào docker daemon.
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/*.user
+**/TestResults/
+**/appsettings.Local.json
